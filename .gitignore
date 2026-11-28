@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Crawler output
+data/
+*.csv
+
+# Logs and editor files
+*.log
+.idea/
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
